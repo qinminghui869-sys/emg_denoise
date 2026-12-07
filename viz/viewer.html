@@ -2328,7 +2328,7 @@
       loadData(parseSampleJson(obj));
     } catch (err) {
       setStatus(
-        `无法自动加载示例（${err.message}）。请用本地服务打开：python3 -m http.server --directory viz 8765`,
+        `无法加载示例（${err.message}）。请用本地服务打开：python3 -m http.server --directory viz 8765`,
         true
       );
     }
@@ -2687,7 +2687,6 @@
 
   window.addEventListener("resize", () => draw());
   syncFilterUiFromState();
-  loadSample();
 })();
   </script>
 </body>
